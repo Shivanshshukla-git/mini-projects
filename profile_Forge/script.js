@@ -134,7 +134,17 @@ class ProfileManager{
         this.pic = document.querySelector("#photoUrl");
         this.container = document.querySelector("#profilesContainer");
 
-        const savedData = JSON.parse(localStorage.getItem("profiles")) || [];
+        let savedData = [];
+        try{
+            const raw = localStorage.getItem("profiles");
+            const parsed = JSON.parse(raw);
+            if(Array.isArray(parsed)){
+                savedData = parsed;
+            }
+        } 
+        catch(err){
+            savedData = [];        
+        }
         this.#users = savedData.map(item => new User(item.name, item.role, item.bio, item.pic))
 
         this.initialize();
@@ -150,8 +160,6 @@ class ProfileManager{
         event.preventDefault();
 
         this.addUser();
-
-        this.saveUsers();
     }
 
     addUser(){
@@ -171,6 +179,8 @@ class ProfileManager{
         this.form.reset();
 
         this.renderProfiles();
+
+        this.saveUsers();
     }
 
     saveUsers(){
