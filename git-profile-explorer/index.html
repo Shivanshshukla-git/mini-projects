@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Shivansh Shukla">
+    <meta name="description" content="Github Profile Explorer">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Github Profile Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        
+        <h1>Github Profile Explorer </h1>
+
+        <div class="form-wrapper">
+            <h2>Enter a Username</h2>
+            <form>
+                <input type="text" id="usernameInput" autocomplete="off" placeholder="Enter the Username.." required>
+                <div class="btn">
+                    <button type="submit" id="searchBtn">Submit</button>
+                    <button type="button" id="clearBtn">Clear recent Searches</button>
+                </div>
+            </form>
+            <div id="recentList" class="recent-list"></div>
+        </div>
+
+        <div id="resultContainer" class="result-container">
+            
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
