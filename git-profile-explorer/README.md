@@ -20,6 +20,7 @@ A simple web app to search any GitHub user and view their profile details along 
 - JavaScript
 - GitHub REST API
 - localStorage
+- Modules
 
 ## Concepts Practiced - 
 
@@ -32,6 +33,7 @@ A simple web app to search any GitHub user and view their profile details along 
 - Working with external APIs
 - localStorage
 - UI states (loading, success, error, empty)
+- modules, export and import
 
 ## How It Works - 
 
@@ -52,6 +54,7 @@ I wrote most of the code myself, including:
 - Profile & repository rendering
 - Recent searches feature
 - Error handling
+- modules logic
 
 I took help only for understanding the logic and step-by-step approach for :
 
