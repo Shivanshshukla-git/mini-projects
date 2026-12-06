@@ -19,7 +19,7 @@ class ProfileManager{
 
         let savedData = [];
         try{
-            const raw = localStorage.getItem("profiles");
+            const raw = localStorage.getItem("profileForge:profiles");
             const parsed = JSON.parse(raw);
             if(Array.isArray(parsed)){
                 savedData = parsed;
@@ -67,7 +67,7 @@ class ProfileManager{
     }
 
     saveUsers(){
-        localStorage.setItem("profiles", JSON.stringify(this.#users));
+        localStorage.setItem("profileForge:profiles", JSON.stringify(this.#users));
     }
 
     renderProfiles(){
