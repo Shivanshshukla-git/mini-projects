@@ -48,3 +48,4 @@ I asked AI to help generate the initial HTML and CSS layout so I could focus on 
 Later, after learning JavaScript Classes and OOP, I upgraded the entire JavaScript codebase into a two-class architecture (User and ProfileManager) using private fields (#users) and safe localStorage parsing.
 
 ## Live Demo - 
+[View Live](https://frontend-mini-builds.netlify.app/profile_forge/)

@@ -47,3 +47,4 @@ I wrote the most of the codes myself, including:
 After finishing the working version, I asked AI to help refactor the code into a cleaner and more organized structure for better readability and learning.
 
 ## Live Demo - 
+[View Live](https://frontend-mini-builds.netlify.app/todo-list/)

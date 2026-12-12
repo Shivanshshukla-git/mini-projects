@@ -62,6 +62,7 @@ I took help only for understanding the logic and step-by-step approach for :
 - Some edge cases (race conditions, invalid usernames)
 
 ## Live Demo - 
+[View Live](https://frontend-mini-builds.netlify.app/git-profile-explorer/)
 
 ## Getting Started - 
 

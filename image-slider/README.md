@@ -46,3 +46,4 @@ I wrote most of the core logic myself, including:
 I took help for improving the transition effect and polishing the overall structure. After completing the project, I also asked AI to suggest a cleaner version of the code for learning purposes.
 
 ## Live Demo - 
+[View Live](https://frontend-mini-builds.netlify.app/image-slider/)
